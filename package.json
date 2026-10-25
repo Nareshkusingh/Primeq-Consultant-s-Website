@@ -1,0 +1,14 @@
+{
+  "name": "primeq-consultant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Primeq Consultant - High-Impact Strategic Management Advisory & Corporate Consulting",
+  "scripts": {
+    "dev": "vite --host --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "devDependencies": {
+    "vite": "^5.4.2"
+  }
+}
